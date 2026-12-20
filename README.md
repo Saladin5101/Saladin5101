@@ -106,9 +106,7 @@ There is a reason why I like C.
 C is direct, simple, and straightforward; it doesn’t beat around the bush or try to justify things by claiming "this is for your own good." 
 
 It forces you to confront every issue head-on—including the "debugging hell" that comes with it. That is precisely why I like it: as C developers, 
-we find both pain and pleasure in what we do.It forces you to confront every issue head-on—including the "debugging hell" that comes with it. 
-
-That is precisely why I like it: as C developers, we find both pain and pleasure in what we do.
+we find both pain and pleasure in what we do.
 ## Rust - Do a Choice Between the More Safe and More Free
 Rust is a great language; it grants you a tremendous amount of freedom within a safe framework.
 
