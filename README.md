@@ -46,7 +46,7 @@ a tab that represents 4 spaces on my computer might appear as 8 spaces on someon
 > [!CAUTION]
 > Note the differences between the standard K&R style and 1TBS.
 >
-> The standard K&R style—as demonstrated by Dennis and Brian—does not place the opening brace for a function on a new line, as shown in the following example:
+> The standard K&R style—as demonstrated by Dennis and Brian—does place the opening brace for a function on a new line, as shown in the following example:
 > ```c
 > int foo(const char* input)
 > {
