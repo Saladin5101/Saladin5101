@@ -1,17 +1,12 @@
-# Part Start: Copyright Notices
-Copyright (C) 2026 Saladin5101
-```
-Permission is granted to copy, distribute and/or modify this document
-under the terms of the GNU Free Documentation License, Version 1.3
-or any later version published by the Free Software Foundation;
-with no Invariant Sections, no Front-Cover Texts, and no Back-Cover Texts.
-A copy of the license is included in the section entitled "GNU
-Free Documentation License".
-```
-(This section has been moved into `LICENSE` file)
+# Part Start
+Hello.
+
+I guess you probably jumped from BSDNetworkibg or E-comOS's repo.
+
+This is a self-introduction document. Read it and then get to know who you want to know.
 
 # Part I: Who Is Saladin5101
-I'm a Chinese and writing many work-side projects. 
+I'm writing many work-side projects. 
 
 Currently, my work is primarily focused on [BSDNetworking](https://github.com/Saladin5101/BSDNetworking) 
 and [E-comOS](https://github.com/e-comos). 
