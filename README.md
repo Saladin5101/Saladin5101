@@ -64,7 +64,8 @@ a tab that represents 4 spaces on my computer might appear as 8 spaces on someon
 I will use VS Code when I need to do some "vibe coding."
 > [!NOTE]
 > I do not like—and certainly do not recommend—installing the Vim extension for VS Code. 
-> At its core, Vim is a command-line tool; if you use a command-line workflow within a graphical user interface (GUI) application, the very advantages of 
+> At its core, Vim is a command-line tool; if you use a command-line workflow within a graphical user 
+> interface (GUI) application, the very advantages of 
 > having a GUI are effectively negated.
 
 
@@ -73,3 +74,58 @@ I will use VS Code when I need to do some "vibe coding."
 > a bad habit of mine is that I never bother to clean them up. So, when you use my projects, please be 
 > sure to check which configuration files suit your needs, or simply delete them.
 
+For a long time, VS Code was my primary development tool, even though its debugging capabilities weren't 
+as good as those in Visual Studio. 
+
+However, when I switched to a ThinkPad, I felt that VS Code was too bloated and heavy, so I moved to a 
+terminal-based editor.
+
+### Vim & Neo Vim
+Don’t get me wrong—I’m no Vim expert. The only commands I regularly use are `:w`, `:q`, `:q!`, `:!COMMAND`, 
+`:LINE`, and `:Ex`. One of its most distinct advantages is that it doesn’t scatter configuration files all over 
+the place (though the `.swp` files are still quite annoying). Granted, Vim doesn’t seem particularly well-suited 
+for trackpad use, but without a trackpad (or a mouse pointer), **what need would I even have for a graphical user interface?**
+
+Mouse support is—in my view—Nvim’s standout feature, though it occasionally causes my copy shortcuts to stop working. It would 
+be even better if that could be fixed.
+
+If someone asks me to recommend an editor, my top choice is Nvim.
+
+### Xcode
+For Swift developers, Xcode is the second-best editor.
+
+Why isn't it the best? Because it’s too severely disconnected from SPM (Swift Package Manager); the two systems operate 
+according to their own separate, incompatible logics—which is quite off-putting.
+
+But it’s better than VS Code, because at least it doesn’t scatter configuration files all over the place.
+## Language of Coding
+> C is a general-purpose programming language with features economy of expression, modern  flow control and data structures, 
+> and a rich set of operators. C is not a ``very high level''  language, nor a ``big'' one, and is not specialized to any particular 
+> area of application. But its  absence of restrictions and its generality make it more convenient and effective for many tasks  
+> than supposedly more powerful.
+>
+> — *The C Programming Language, 2nd Edition*(In the text below, this source is designated as Beta)
+
+## C - My Favorite Language
+There is a reason why I like C.
+C is direct, simple, and straightforward; it doesn’t beat around the bush or try to justify things by claiming "this is for your own good." 
+
+It forces you to confront every issue head-on—including the "debugging hell" that comes with it. That is precisely why I like it: as C developers, 
+we find both pain and pleasure in what we do.It forces you to confront every issue head-on—including the "debugging hell" that comes with it. 
+
+That is precisely why I like it: as C developers, we find both pain and pleasure in what we do.
+## Rust - Do a Choice Between the More Safe and More Free
+Rust is a great language; it grants you a tremendous amount of freedom within a safe framework.
+
+This language shows us that many errors could be avoided at compile time, rather than being discovered only at runtime (especially "silent errors").
+
+If it were a bit freer, I would fall in love with it; but we are forced to choose between freedom and security.
+## Part III: Projects
+I'm working for these projects
+- BSDNetworking
+- E-comOS
+- QuickSky
+### If Some Projects No Longer Update
+Because I don't have any feedback, so I haven't continue follow them.
+
+If you want me to continue develop them, just open an issue thread and speak the things that you want.
