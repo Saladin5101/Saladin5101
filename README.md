@@ -67,5 +67,9 @@ I will use VS Code when I need to do some "vibe coding."
 > At its core, Vim is a command-line tool; if you use a command-line workflow within a graphical user interface (GUI) application, the very advantages of 
 > having a GUI are effectively negated.
 
+
 > [!WARNING]
-> 
+> One annoying habit of VS Code is that it tends to leave configuration files scattered everywhere—and
+> a bad habit of mine is that I never bother to clean them up. So, when you use my projects, please be 
+> sure to check which configuration files suit your needs, or simply delete them.
+
