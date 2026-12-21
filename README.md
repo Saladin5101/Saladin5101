@@ -1,4 +1,4 @@
-# Part Start
+# Starter Part: Hello, Hello.
 Hello.
 
 I guess you probably jumped from BSDNetworkibg or E-comOS's repo.
