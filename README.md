@@ -6,7 +6,7 @@ I guess you probably jumped from BSDNetworkibg or E-comOS's repo.
 This is a self-introduction document. Read it and then get to know who you want to know.
 
 # Part I: Who Is Saladin5101
-I'm writing many work-side projects. 
+I'm writing many personal projects. 
 
 Currently, my work is primarily focused on [BSDNetworking](https://github.com/Saladin5101/BSDNetworking) 
 and [E-comOS](https://github.com/e-comos). 
@@ -15,7 +15,7 @@ As for other work-side projects, I'm open to receiving input and suggestions fro
 and will incorporate any parts that are reasonable. 
 
 My typical response time is **between 2 and 48 hours**; 
-if I still have't replied to your message after this period, try sending an email to this address:
+if I still haven't replied to your message after this period, try sending an email to this address:
 ```
 	saladin510@outlook.com
 ```
